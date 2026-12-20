@@ -1,0 +1,22 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local editor/OS noise
+.DS_Store
+Thumbs.db
+
+# Local manual backups (originals stay on disk, out of version control)
+/kb.py.bak*
+/kb.py.v2-*.bak
+
+# Self-test scratch output and archived snapshots
+/.selftest/tmp*/
+/.selftest/probe*/
+/.selftest/red2/
+/.selftest/_*
+/.selftest/kb.py
+
+# Local runtime state
+/.kb/
+/docs/kb/
